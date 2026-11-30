@@ -1,5 +1,5 @@
-103.31.4.169#EU_chosen
-www.udacity.com#EU_chosen
-173.245.49.242#EU_chosen
+198.41.214.80#EU_chosen
 198.41.209.203#EU_chosen
-108.162.192.217#EU_chosen
+104.25.139.241#EU_chosen
+141.101.120.205#EU_chosen
+104.17.30.100#EU_chosen
