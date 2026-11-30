@@ -1,2 +1,5 @@
 www.udacity.com#HK_chosen
 108.162.192.217#HK_chosen
+198.41.214.80#HK_chosen
+104.25.139.241#HK_chosen
+141.101.120.205#HK_chosen
