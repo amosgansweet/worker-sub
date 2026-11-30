@@ -1,4 +1,5 @@
 www.udacity.com#JP_chosen
-108.162.192.217#JP_chosen
-103.21.244.176#JP_chosen
-190.93.244.202#JP_chosen
+www.iakeys.com#JP_chosen
+104.24.63.98#JP_chosen
+198.41.214.80#JP_chosen
+104.25.139.241#JP_chosen
