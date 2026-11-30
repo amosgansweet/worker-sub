@@ -1,2 +1,5 @@
-www.udacity.com#US_chosen
 108.162.192.217#US_chosen
+104.17.30.100#US_chosen
+104.21.57.33#US_chosen
+104.27.119.10#US_chosen
+www.whatismyip.com#US_chosen
