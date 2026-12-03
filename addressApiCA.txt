@@ -1,5 +1,5 @@
-141.101.120.205#CA_chosen
 104.17.30.100#CA_chosen
-104.21.57.33#CA_chosen
-www.udacity.com#CA_chosen
-104.27.119.10#CA_chosen
+190.93.246.203#CA_chosen
+188.114.96.237#CA_chosen
+104.25.61.76#CA_chosen
+104.18.21.5#CA_chosen
