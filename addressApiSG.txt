@@ -1,5 +1,5 @@
-188.114.97.22#SG_chosen
+173.245.59.188#SG_chosen
 104.18.115.57#SG_chosen
+198.41.203.231#SG_chosen
+104.25.152.108#SG_chosen
 104.27.119.10#SG_chosen
-108.162.192.217#SG_chosen
-www.udacity.com#SG_chosen
