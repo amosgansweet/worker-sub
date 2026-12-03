@@ -1,5 +1,5 @@
-198.41.214.80#EU_chosen
-198.41.209.203#EU_chosen
-104.25.139.241#EU_chosen
+104.25.152.108#EU_chosen
 141.101.120.205#EU_chosen
-104.17.30.100#EU_chosen
+104.25.154.174#EU_chosen
+190.93.246.203#EU_chosen
+188.114.96.237#EU_chosen
