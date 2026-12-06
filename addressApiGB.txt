@@ -1,5 +1,5 @@
-104.18.21.5#GB_chosen
+104.25.24.197#GB_chosen
 www.whatismyip.com#GB_chosen
-173.245.58.166#GB_chosen
-103.31.4.229#GB_chosen
-103.31.4.132#GB_chosen
+190.93.246.156#GB_chosen
+104.18.21.5#GB_chosen
+198.41.211.38#GB_chosen
