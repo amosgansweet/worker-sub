@@ -1,5 +1,5 @@
-103.31.4.170#JP_chosen
-173.245.59.188#JP_chosen
-www.whatismyip.com#JP_chosen
-103.31.4.60#JP_chosen
+www.udacity.com#JP_chosen
 104.25.13.229#JP_chosen
+172.67.221.143#JP_chosen
+103.31.4.170#JP_chosen
+103.31.4.60#JP_chosen
