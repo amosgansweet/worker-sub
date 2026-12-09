@@ -1,5 +1,5 @@
 104.25.24.197#US_chosen
-190.93.246.156#US_chosen
-198.41.211.38#US_chosen
-103.31.4.170#US_chosen
 www.whatismyip.com#US_chosen
+www.udacity.com#US_chosen
+172.67.221.143#US_chosen
+103.31.4.170#US_chosen
