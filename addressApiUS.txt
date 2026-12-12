@@ -1,5 +1,5 @@
-104.25.24.197#US_chosen
-www.whatismyip.com#US_chosen
-www.udacity.com#US_chosen
-172.67.221.143#US_chosen
-103.31.4.170#US_chosen
+www.baipiao.eu.org#US_chosen
+iplocation.io#US_chosen
+www.gov.ua#US_chosen
+www.gco.gov.qa#US_chosen
+104.24.57.173#US_chosen
