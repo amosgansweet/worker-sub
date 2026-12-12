@@ -1,5 +1,5 @@
-104.24.204.78#KR_chosen
-198.41.215.35#KR_chosen
+103.21.244.56#KR_chosen
+162.159.236.244#KR_chosen
 190.93.247.65#KR_chosen
-103.21.244.163#KR_chosen
-104.25.13.229#KR_chosen
+104.27.1.48#KR_chosen
+104.27.20.167#KR_chosen
