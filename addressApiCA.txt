@@ -1,5 +1,5 @@
-104.25.13.229#CA_chosen
+103.21.244.56#CA_chosen
+162.159.236.244#CA_chosen
+104.27.1.48#CA_chosen
+104.27.20.167#CA_chosen
 104.24.204.78#CA_chosen
-198.41.215.35#CA_chosen
-103.21.244.163#CA_chosen
-141.101.122.123#CA_chosen
