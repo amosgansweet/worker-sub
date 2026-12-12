@@ -1,5 +1,5 @@
-www.udacity.com#JP_chosen
-104.25.13.229#JP_chosen
-172.67.221.143#JP_chosen
-103.31.4.170#JP_chosen
-103.31.4.60#JP_chosen
+www.baipiao.eu.org#JP_chosen
+iplocation.io#JP_chosen
+www.gov.ua#JP_chosen
+www.gco.gov.qa#JP_chosen
+104.24.57.173#JP_chosen
