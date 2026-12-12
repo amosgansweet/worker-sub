@@ -1,5 +1,5 @@
-104.24.204.78#HK_chosen
-198.41.215.35#HK_chosen
-141.101.122.123#HK_chosen
-103.21.244.163#HK_chosen
 190.93.247.65#HK_chosen
+www.udemy.com#HK_chosen
+www.ipchicken.com#HK_chosen
+www.visakorea.com#HK_chosen
+saas.sin.fan#HK_chosen
