@@ -1,5 +1,5 @@
-www.baipiao.eu.org#JP_chosen
-iplocation.io#JP_chosen
-www.gov.ua#JP_chosen
-www.gco.gov.qa#JP_chosen
-104.24.57.173#JP_chosen
+162.159.244.82#JP_chosen
+104.24.200.230#JP_chosen
+103.21.244.247#JP_chosen
+103.31.4.60#JP_chosen
+198.41.222.207#JP_chosen
