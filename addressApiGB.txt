@@ -1,5 +1,5 @@
-www.ipchicken.com#GB_chosen
-www.visakorea.com#GB_chosen
-saas.sin.fan#GB_chosen
-russia.com#GB_chosen
-www.baipiao.eu.org#GB_chosen
+198.41.223.222#GB_chosen
+103.31.4.149#GB_chosen
+103.21.244.175#GB_chosen
+104.24.202.93#GB_chosen
+162.159.244.82#GB_chosen
