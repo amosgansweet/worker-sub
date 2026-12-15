@@ -1,5 +1,5 @@
-190.93.247.65#HK_chosen
-www.udemy.com#HK_chosen
-www.ipchicken.com#HK_chosen
-www.visakorea.com#HK_chosen
-saas.sin.fan#HK_chosen
+198.41.222.207#HK_chosen
+198.41.223.222#HK_chosen
+103.31.4.149#HK_chosen
+103.21.244.175#HK_chosen
+104.24.202.93#HK_chosen
