@@ -1,5 +1,5 @@
-www.baipiao.eu.org#US_chosen
-iplocation.io#US_chosen
-www.gov.ua#US_chosen
-www.gco.gov.qa#US_chosen
-104.24.57.173#US_chosen
+104.24.202.93#US_chosen
+162.159.244.82#US_chosen
+104.24.200.230#US_chosen
+103.21.244.247#US_chosen
+103.31.4.60#US_chosen
