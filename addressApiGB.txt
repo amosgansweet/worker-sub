@@ -1,5 +1,5 @@
-198.41.223.222#GB_chosen
-103.31.4.149#GB_chosen
+104.27.68.171#GB_chosen
+104.16.42.164#GB_chosen
+108.162.195.85#GB_chosen
 103.21.244.175#GB_chosen
-104.24.202.93#GB_chosen
-162.159.244.82#GB_chosen
+198.41.223.222#GB_chosen
