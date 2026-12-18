@@ -1,5 +1,5 @@
-198.41.223.222#CA_chosen
-104.27.20.167#CA_chosen
-162.159.236.244#CA_chosen
-103.31.4.149#CA_chosen
-104.24.204.78#CA_chosen
+mfa.gov.ua#CA_chosen
+190.93.246.140#CA_chosen
+104.27.69.42#CA_chosen
+104.27.68.171#CA_chosen
+104.16.42.164#CA_chosen
