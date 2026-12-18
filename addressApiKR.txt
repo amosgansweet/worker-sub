@@ -1,5 +1,5 @@
-198.41.222.207#KR_chosen
-198.41.223.222#KR_chosen
-103.21.244.56#KR_chosen
-103.31.4.149#KR_chosen
+108.162.198.119#KR_chosen
+www.udacity.com#KR_chosen
 104.27.1.48#KR_chosen
+103.21.244.56#KR_chosen
+www.whatismyip.com#KR_chosen
