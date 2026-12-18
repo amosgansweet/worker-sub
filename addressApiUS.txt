@@ -1,5 +1,5 @@
-104.24.202.93#US_chosen
-162.159.244.82#US_chosen
-104.24.200.230#US_chosen
-103.21.244.247#US_chosen
-103.31.4.60#US_chosen
+190.93.246.140#US_chosen
+104.27.69.42#US_chosen
+104.27.68.171#US_chosen
+104.16.42.164#US_chosen
+108.162.195.85#US_chosen
