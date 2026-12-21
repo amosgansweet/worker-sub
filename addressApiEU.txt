@@ -1,5 +1,5 @@
+162.159.33.158#EU_chosen
 104.27.37.200#EU_chosen
-mfa.gov.ua#EU_chosen
-190.93.246.140#EU_chosen
+162.159.250.114#EU_chosen
+www.whatismyip.com#EU_chosen
 104.27.69.42#EU_chosen
-104.27.68.171#EU_chosen
