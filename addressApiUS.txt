@@ -1,5 +1,5 @@
-190.93.246.140#US_chosen
-104.27.69.42#US_chosen
-104.27.68.171#US_chosen
+162.159.250.114#US_chosen
 104.16.42.164#US_chosen
+www.whatismyip.com#US_chosen
 108.162.195.85#US_chosen
+104.27.69.42#US_chosen
