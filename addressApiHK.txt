@@ -1,5 +1,5 @@
-www.whatismyip.com#HK_chosen
-103.31.4.149#HK_chosen
-mfa.gov.ua#HK_chosen
-104.24.202.93#HK_chosen
+104.25.237.244#HK_chosen
+104.27.125.200#HK_chosen
 190.93.246.140#HK_chosen
+162.159.33.158#HK_chosen
+www.whatismyip.com#HK_chosen
