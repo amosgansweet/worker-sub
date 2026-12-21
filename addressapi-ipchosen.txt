@@ -1,5 +1,5 @@
-190.93.246.140#ipchosen
 104.27.69.42#ipchosen
+190.93.246.193#ipchosen
+104.25.237.244#ipchosen
+104.27.125.200#ipchosen
 104.27.68.171#ipchosen
-104.16.42.164#ipchosen
-108.162.195.85#ipchosen
