@@ -1,5 +1,5 @@
-190.93.246.193#KR_chosen
-104.25.237.244#KR_chosen
-104.27.125.200#KR_chosen
-www.whatismyip.com#KR_chosen
-103.21.244.56#KR_chosen
+fbi.gov#KR_chosen
+whatismyipaddress.com#KR_chosen
+108.162.192.227#KR_chosen
+108.162.193.29#KR_chosen
+104.17.228.187#KR_chosen
