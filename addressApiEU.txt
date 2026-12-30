@@ -1,5 +1,5 @@
-162.159.33.158#EU_chosen
 104.27.37.200#EU_chosen
+103.31.4.238#EU_chosen
+173.245.49.105#EU_chosen
+104.19.135.243#EU_chosen
 162.159.250.114#EU_chosen
-www.whatismyip.com#EU_chosen
-104.27.69.42#EU_chosen
