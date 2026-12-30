@@ -1,5 +1,5 @@
-190.93.246.140#CA_chosen
-190.93.246.193#CA_chosen
-104.25.237.244#CA_chosen
-104.27.125.200#CA_chosen
-104.27.69.42#CA_chosen
+www.ipchicken.com#CA_chosen
+gur.gov.ua#CA_chosen
+www.iplocation.net#CA_chosen
+fbi.gov#CA_chosen
+whatismyipaddress.com#CA_chosen
