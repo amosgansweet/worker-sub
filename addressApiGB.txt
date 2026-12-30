@@ -1,5 +1,5 @@
 190.93.246.193#GB_chosen
-104.25.237.244#GB_chosen
-104.27.125.200#GB_chosen
 103.21.244.175#GB_chosen
-162.159.33.158#GB_chosen
+104.25.237.244#GB_chosen
+russia.com#GB_chosen
+sub.danfeng.eu.org#GB_chosen
